@@ -1,1 +1,1 @@
-{"name": "Calculadora de sonido y RF", "short_name": "Sonido RF", "start_url": "./", "display": "standalone", "background_color": "#160c4d", "theme_color": "#160c4d", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "Calculadora de sonido y RF", "short_name": "Sonido RF", "start_url": "./", "display": "standalone", "background_color": "#f2f2f7", "theme_color": "#f2f2f7", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
